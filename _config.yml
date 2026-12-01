@@ -15,7 +15,7 @@ name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu - PhD candidate at HKUST NLP Group"
 url                      : https://spanellisnikolaos564-wq.github.io # The base hostname & protocol for your site
 baseurl                  : "/LJT-Homepage" # the subpath of your site
-epository               : "spanellisnikolaos564-wq/LJT-Homepage"
+repository               : "spanellisnikolaos564-wq/LJT-Homepage"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
